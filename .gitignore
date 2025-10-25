@@ -1,0 +1,33 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+TestResult*/
+*.trx
+
+# NuGet
+*.nupkg
+**/packages/
+
+# Coverage
+coverage/
+*.opencover.xml
+
+

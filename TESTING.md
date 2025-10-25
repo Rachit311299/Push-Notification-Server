@@ -1,6 +1,6 @@
 # Testing Guide
 
-Quick reference for testing the Push Notification Server.
+Quick reference for testing the MQ Broker.
 
 ## Test Scripts
 

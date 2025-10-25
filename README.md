@@ -55,7 +55,7 @@ A production-grade-feeling, real-time push notification broker built with C# and
 ### 1. Clone and Build
 ```bash
 git clone <repository-url>
-cd PushServer
+cd "MQ Broker"
 dotnet build
 ```
 
@@ -218,7 +218,7 @@ Modify in `WebSocketHub.HeartbeatLoopAsync()`.
 ## 🏛️ Project Structure
 
 ```
-PushServer/
+MQ Broker/
 ├── src/
 │   ├── Server.App/                 # Main application
 │   │   ├── Controllers/           # HTTP controllers

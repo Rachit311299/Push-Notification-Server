@@ -1,4 +1,4 @@
-# WebSocket Test Script for Push Notification Server
+# WebSocket Test Script for MQ Broker
 # Usage: .\test-websocket.ps1
 
 Write-Host "=== WebSocket Client Test ===" -ForegroundColor Cyan
